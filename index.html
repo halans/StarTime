@@ -1,0 +1,250 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>StarTime — Your longest sharp exposure</title>
+  <meta name="description" content="StarTime works out the longest shutter speed before stars trail, for your camera, lens and sky. Full NPF rule, Night red, offline and private. Free for iPhone and iPad.">
+  <meta name="theme-color" content="#11191d">
+  <link rel="canonical" href="https://halans.github.io/StarTime/">
+  <meta name="robots" content="index, follow">
+  <meta property="og:type" content="website">
+  <meta property="og:site_name" content="StarTime">
+  <meta property="og:url" content="https://halans.github.io/StarTime/">
+  <meta property="og:title" content="StarTime — Your longest sharp exposure">
+  <meta property="og:description" content="The shutter speed before stars trail, for your camera, lens and sky. Full NPF rule, Night red, offline and private. Free on iPhone.">
+  <meta property="og:locale" content="en_AU">
+  <meta property="og:image" content="https://halans.github.io/StarTime/assets/og-image.png">
+  <meta property="og:image:type" content="image/png">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta property="og:image:alt" content="The StarTime icon, a glossy four-point star circled by dashed star trails, beside the tagline Your longest sharp exposure.">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="StarTime — Your longest sharp exposure">
+  <meta name="twitter:description" content="The shutter speed before stars trail, for your camera, lens and sky. Free, offline, full NPF rule.">
+  <meta name="twitter:image" content="https://halans.github.io/StarTime/assets/og-image.png">
+  <meta name="twitter:image:alt" content="The StarTime icon beside the tagline Your longest sharp exposure.">
+  <script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "MobileApplication",
+  "name": "StarTime",
+  "alternateName": "StarTime: Star Trail Shutter",
+  "description": "An offline field calculator for untracked star photography. StarTime gives the longest shutter setting before stars visibly trail, for your camera, lens and part of the sky, using the full NPF rule.",
+  "operatingSystem": "iOS 27.2 or later",
+  "applicationCategory": "PhotographyApplication",
+  "url": "https://halans.github.io/StarTime/",
+  "image": "https://halans.github.io/StarTime/assets/og-image.png",
+  "screenshot": [
+    "https://halans.github.io/StarTime/assets/screens/main.jpg",
+    "https://halans.github.io/StarTime/assets/screens/duo-open.jpg"
+  ],
+  "offers": { "@type": "Offer", "price": "0", "priceCurrency": "USD" },
+  "author": { "@type": "Person", "name": "JJ Halans" }
+}
+  </script>
+  <link rel="icon" href="assets/favicon.ico" sizes="any">
+  <link rel="icon" type="image/png" sizes="192x192" href="assets/favicon-192.png">
+  <link rel="apple-touch-icon" href="assets/apple-touch-icon.png">
+  <link rel="stylesheet" href="assets/site.css">
+</head>
+<body>
+  <!-- Night red is a checkbox, so it works without JavaScript. -->
+  <input type="checkbox" id="night-red" class="visually-hidden" aria-label="Night red">
+  <header>
+    <nav class="wrap nav" aria-label="Main">
+      <a class="brand" href="#top"><img src="assets/favicon.png" alt="" width="32" height="32">StarTime</a>
+      <ul>
+        <li><a href="#how">How it works</a></li>
+        <li><a href="#features">Features</a></li>
+        <li><a href="#duo">iPhone Duo</a></li>
+        <li><a href="support.html">Support</a></li>
+        <li><a href="privacy.html">Privacy</a></li>
+      </ul>
+      <label class="night-switch" for="night-red"><span class="moon" aria-hidden="true"></span><span class="state">Night red</span></label>
+    </nav>
+  </header>
+
+  <main id="top">
+    <section class="hero">
+      <div class="wrap hero-grid">
+        <div>
+          <img class="app-icon" src="assets/icon.png" alt="StarTime app icon" width="96" height="96">
+          <p class="eyebrow">For Milky Way and nightscape photographers</p>
+          <h1>Your longest sharp exposure.</h1>
+          <p class="lead">StarTime works out how long you can keep the shutter open before stars trail — for your camera, your lens and your part of the sky.</p>
+          <div class="cta">
+            <span class="badge" role="note">Coming soon<small>Free on the App Store</small></span>
+            <a href="#how">See how it works →</a>
+          </div>
+          <ul class="facts" aria-label="At a glance">
+            <li>Free</li>
+            <li>Offline</li>
+            <li>Full NPF rule</li>
+            <li>No data collected</li>
+          </ul>
+        </div>
+        <div class="hero-art">
+          <svg class="trails" viewBox="-300 -300 600 600" aria-hidden="true" focusable="false">
+            <g fill="none" stroke="currentColor" stroke-width="1" stroke-dasharray="3 6" stroke-linecap="round">
+              <circle r="40"/><circle r="70"/><circle r="100"/><circle r="130"/><circle r="160"/>
+              <circle r="190"/><circle r="220"/><circle r="250"/><circle r="280"/>
+            </g>
+            <g fill="currentColor">
+              <circle r="3"/><circle cx="70" cy="0" r="2.2"/><circle cx="-92" cy="-38" r="2"/>
+              <circle cx="112" cy="-80" r="1.8"/><circle cx="-60" cy="148" r="2.2"/><circle cx="170" cy="80" r="1.6"/>
+              <circle cx="-210" cy="-60" r="2"/><circle cx="40" cy="-246" r="1.8"/><circle cx="230" cy="-110" r="1.6"/>
+            </g>
+          </svg>
+          <div class="screen">
+            <img src="assets/screens/main.jpg" width="689" height="1430" alt="StarTime's main screen: a recommended shutter of 5 seconds with a calculated limit of 5.50 seconds, above focal length, aperture and sky target buttons.">
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section id="how">
+      <div class="wrap">
+        <p class="eyebrow">How it works</p>
+        <h2>Three taps to a shutter speed.</h2>
+        <div class="grid-3" style="margin-top:32px">
+          <div class="card">
+            <span class="step-number">1</span>
+            <h3>Save your camera</h3>
+            <p>Enter the sensor width and pixel count for the most precise result, or a format and megapixels for an estimate. Do it once per body.</p>
+          </div>
+          <div class="card">
+            <span class="step-number">2</span>
+            <h3>Set the lens</h3>
+            <p>Tap the actual focal length and the aperture you'll shoot at, or add your own value for each.</p>
+          </div>
+          <div class="card">
+            <span class="step-number">3</span>
+            <h3>Pick the sky</h3>
+            <p>Keep the safe equator default, or pick the Milky Way core, Cassiopeia, the Southern Cross or a custom declination.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section id="example">
+      <div class="wrap">
+        <p class="eyebrow">Why not the 500 rule?</p>
+        <h2>Modern sensors show trailing sooner.</h2>
+        <p class="lead">The 500 rule ignores pixel size. StarTime uses the full NPF rule by Frédéric Michaud, which accounts for focal length, aperture, pixel pitch and declination — and rounds down to a setting your camera actually has.</p>
+        <div class="example" style="margin-top:32px">
+          <div class="card">
+            <p class="label">Leica SL2-S · 24 mm · f/2.8</p>
+            <p class="result-value">5<span> s</span></p>
+            <p class="result-limit">Calculated limit <strong>5.50 s</strong></p>
+          </div>
+          <div class="card">
+            <p class="label">Fujifilm X-T5 · 24 mm · f/2.8</p>
+            <p class="result-value">3.2<span> s</span></p>
+            <p class="result-limit">Calculated limit <strong>3.80 s</strong></p>
+          </div>
+        </div>
+        <p style="margin-top:20px">Same lens, same sky: the X-T5's smaller pixels resolve finer detail, so they reveal movement sooner. The 500 rule would suggest about 20 seconds for both.</p>
+      </div>
+    </section>
+
+    <section id="features">
+      <div class="wrap">
+        <p class="eyebrow">Features</p>
+        <h2>Built for the field.</h2>
+        <div class="grid-3" style="margin-top:32px">
+          <div class="card feature">
+            <h3><span class="icon" aria-hidden="true">◎</span>One answer, up front</h3>
+            <p>The setting to dial in, in large type, with the unrounded limit underneath. Clear warnings past 30 seconds, below the fastest setting and at the celestial pole.</p>
+          </div>
+          <div class="card feature">
+            <h3><span class="icon" aria-hidden="true">☾</span>Night red</h3>
+            <p>Every colour turns to dim red, with the same layout and controls. Try it with the switch at the top of this page.</p>
+          </div>
+          <div class="card feature">
+            <h3><span class="icon" aria-hidden="true">✦</span>A gentle flashlight</h3>
+            <p>The torch starts at 5% brightness to protect your dark adaptation, with Medium and Full a long-press away. It switches off when you leave the app.</p>
+          </div>
+          <div class="card feature">
+            <h3><span class="icon" aria-hidden="true">◈</span>Every camera you shoot</h3>
+            <p>Save several bodies and switch in a tap. StarTime shows when pixel pitch is an estimate and never invents a spec you didn't enter.</p>
+          </div>
+          <div class="card feature">
+            <h3><span class="icon" aria-hidden="true">✧</span>Sky targets</h3>
+            <p>Pick what you're shooting rather than a number. Set your hemisphere to see which targets sit low or barely rise where you are.</p>
+          </div>
+          <div class="card feature">
+            <h3><span class="icon" aria-hidden="true">⌁</span>Shows its working</h3>
+            <p>A plain-language explanation of the method, the tolerance and the assumptions, formula included, with the NPF credit in Settings.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section id="screens">
+      <div class="wrap">
+        <p class="eyebrow">A closer look</p>
+        <h2>Simple where it counts.</h2>
+        <div class="screens" style="margin-top:32px">
+          <figure>
+            <div class="shot phone"><img src="assets/screens/cameras.jpg" width="689" height="1500" loading="lazy" alt="The Cameras list with the active camera checked and an Add camera button."></div>
+            <figcaption>Save every camera you shoot</figcaption>
+          </figure>
+          <figure>
+            <div class="shot phone"><img src="assets/screens/help.jpg" width="689" height="1500" loading="lazy" alt="The Using StarTime help page with numbered steps."></div>
+            <figcaption>Help for the field, step by step</figcaption>
+          </figure>
+          <figure>
+            <div class="shot phone"><img src="assets/screens/settings.jpg" width="689" height="1500" loading="lazy" alt="Settings with Night red, hemisphere, help and the NPF credit."></div>
+            <figcaption>Settings, help and the NPF credit</figcaption>
+          </figure>
+        </div>
+      </div>
+    </section>
+
+    <section id="duo">
+      <div class="wrap split">
+        <div>
+          <p class="eyebrow">iPhone Duo</p>
+          <h2>Made for iPhone Duo.</h2>
+          <p class="lead">StarTime adapts to every pose.</p>
+          <ul class="checks">
+            <li>Full width on the outer display, with StarTime beside the status bar.</li>
+            <li>Fully open, controls and result sit side by side.</li>
+            <li>Half-open on a tripod leg, the answer sits above the fold and the controls below — nothing on the crease.</li>
+          </ul>
+        </div>
+        <div class="shot"><img src="assets/screens/duo-open.jpg" width="1499" height="1055" loading="lazy" alt="StarTime on the iPhone Duo inner display: focal length, aperture, sky target and camera on the left, the recommended shutter and test-shot advice on the right."></div>
+      </div>
+    </section>
+
+    <section id="privacy">
+      <div class="wrap">
+        <div class="card">
+          <p class="eyebrow">Private by design</p>
+          <h2>Works where there's no signal.</h2>
+          <p class="lead">No account, no network, no analytics and no permission prompts. Your cameras and settings stay on your device. <a href="privacy.html">Read the privacy policy</a>.</p>
+        </div>
+      </div>
+    </section>
+
+    <section id="honest">
+      <div class="wrap">
+        <p class="eyebrow">What it isn't</p>
+        <h2>An honest estimate.</h2>
+        <p class="lead">StarTime estimates a star-trailing limit for one point in the sky. It doesn't set brightness, ISO or noise, cover tracked or stacked exposures, or control your camera. Wide-angle corners can trail sooner, so always take a test shot and check the stars at 100%.</p>
+      </div>
+    </section>
+  </main>
+
+  <footer>
+    <div class="wrap">
+      <p>© 2026 StarTime. NPF rule by Frédéric Michaud for the Société Astronomique du Havre (SAH); non-commercial use. StarTime is free and not monetised. iPhone and iPhone Duo are trademarks of Apple Inc. StarTime isn't affiliated with or endorsed by Apple.</p>
+      <ul>
+        <li><a href="support.html">Support</a></li>
+        <li><a href="privacy.html">Privacy</a></li>
+      </ul>
+    </div>
+  </footer>
+</body>
+</html>

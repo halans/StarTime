@@ -1,0 +1,120 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Support — StarTime</title>
+  <meta name="description" content="Answers to common questions about StarTime, the NPF rule and the results, and how to get in touch.">
+  <meta name="theme-color" content="#11191d">
+  <link rel="canonical" href="https://halans.github.io/StarTime/support.html">
+  <meta property="og:type" content="website">
+  <meta property="og:site_name" content="StarTime">
+  <meta property="og:url" content="https://halans.github.io/StarTime/support.html">
+  <meta property="og:title" content="StarTime support">
+  <meta property="og:description" content="Answers to common questions about StarTime and the NPF rule, and how to get in touch.">
+  <meta property="og:image" content="https://halans.github.io/StarTime/assets/og-image.png">
+  <meta name="twitter:card" content="summary_large_image">
+  <link rel="icon" href="assets/favicon.ico" sizes="any">
+  <link rel="icon" type="image/png" sizes="192x192" href="assets/favicon-192.png">
+  <link rel="apple-touch-icon" href="assets/apple-touch-icon.png">
+  <link rel="stylesheet" href="assets/site.css">
+</head>
+<body>
+  <input type="checkbox" id="night-red" class="visually-hidden" aria-label="Night red">
+  <header>
+    <nav class="wrap nav" aria-label="Main">
+      <a class="brand" href="index.html"><img src="assets/favicon.png" alt="" width="32" height="32">StarTime</a>
+      <ul>
+        <li><a href="index.html#how">How it works</a></li>
+        <li><a href="index.html#features">Features</a></li>
+        <li><a href="support.html" aria-current="page">Support</a></li>
+        <li><a href="privacy.html">Privacy</a></li>
+      </ul>
+      <label class="night-switch" for="night-red"><span class="moon" aria-hidden="true"></span><span class="state">Night red</span></label>
+    </nav>
+  </header>
+
+  <main class="wrap doc">
+    <p class="eyebrow">Support</p>
+    <h1>Questions and answers.</h1>
+
+    <h2>The result</h2>
+    <details>
+      <summary>What does the big number mean?</summary>
+      <p>It's the longest standard shutter setting at or below the calculated limit, for your camera, lens and sky target. The calculated limit underneath is the unrounded value. StarTime always rounds down, never up.</p>
+    </details>
+    <details>
+      <summary>Why is it shorter than the 500 rule?</summary>
+      <p>The 500 rule ignores pixel size. Today's sensors have much smaller pixels than film grain, so they show stars moving sooner. StarTime uses the full NPF rule, which includes pixel pitch, aperture and declination.</p>
+    </details>
+    <details>
+      <summary>Is the result exact?</summary>
+      <p>It's an estimate for one point in the sky — the celestial equator by default, or the centre of your target. Wide-angle corners can trail sooner. Always take a test shot and check the stars at 100%, including the corners.</p>
+    </details>
+    <details>
+      <summary>What does "Longer than the slowest setting" mean?</summary>
+      <p>The limit is past 30 seconds, the longest standard setting. StarTime shows 30 s, which is the table maximum, not the calculated limit.</p>
+    </details>
+    <details>
+      <summary>Why is there no recommendation at the celestial pole?</summary>
+      <p>Right at a pole the model gives no finite limit. Use the default sky target instead; stars elsewhere in the frame can still trail.</p>
+    </details>
+
+    <h2>Setting up</h2>
+    <details>
+      <summary>Which camera spec should I enter?</summary>
+      <p>Sensor width and horizontal pixel count give the most precise pixel pitch. Format and megapixels give an estimate, which StarTime marks with ≈. If you know a verified pixel pitch, you can enter that directly.</p>
+    </details>
+    <details>
+      <summary>Should I enter the 35 mm equivalent focal length?</summary>
+      <p>No. Enter the actual focal length printed on the lens. StarTime supports rectilinear (non-fisheye) lenses.</p>
+    </details>
+    <details>
+      <summary>What is declination?</summary>
+      <p>The sky's latitude: how far north or south of the celestial equator a star is. It isn't the height above the horizon, and your own location doesn't change it. Pick a named sky target if you're not sure.</p>
+    </details>
+    <details>
+      <summary>Why are some sky targets marked Low or Rarely up?</summary>
+      <p>Set your hemisphere in Settings, and StarTime marks targets that sit low or barely rise there, assuming typical mid-latitudes. Near the tropics more of the sky is up, so you can still pick any target.</p>
+    </details>
+
+    <h2>In the field</h2>
+    <details>
+      <summary>Does StarTime work without signal?</summary>
+      <p>Yes. StarTime never uses the network.</p>
+    </details>
+    <details>
+      <summary>How do I keep my night vision?</summary>
+      <p>Turn on Night red with the button on the result card, and lower your screen brightness. The flashlight starts at 5% brightness; touch and hold it for Medium or Full.</p>
+    </details>
+    <details>
+      <summary>Does StarTime control my camera?</summary>
+      <p>No. StarTime is the calculator; you dial the setting in yourself. It doesn't cover tracked or stacked exposures either.</p>
+    </details>
+
+    <h2>About</h2>
+    <details>
+      <summary>What is the NPF rule?</summary>
+      <p>A method by Frédéric Michaud for the Société Astronomique du Havre for estimating how long stars can drift across the sensor before the movement is larger than the blur the lens, sensor and atmosphere already create. StarTime uses it under its non-commercial terms, credits it in Settings, and is free.</p>
+    </details>
+    <details>
+      <summary>What does StarTime need?</summary>
+      <p>An iPhone or iPad with iOS 27.2 or later. It also supports iPhone Duo.</p>
+    </details>
+
+    <h2 id="contact">Contact</h2>
+    <p>Found a bug, or have a question or an idea? Open an issue on GitHub, and include your device model and iOS version if you can, or email <a href="mailto:support@halans.dev">support@halans.dev</a>.</p>
+    <p><a class="button" href="https://github.com/halans/StarTime/issues">Open an Issue</a></p>
+  </main>
+
+  <footer>
+    <div class="wrap">
+      <p>© 2026 StarTime. NPF rule by Frédéric Michaud for the Société Astronomique du Havre (SAH); non-commercial use. iPhone and iPhone Duo are trademarks of Apple Inc. StarTime isn't affiliated with or endorsed by Apple.</p>
+      <ul>
+        <li><a href="support.html">Support</a></li>
+        <li><a href="privacy.html">Privacy</a></li>
+      </ul>
+    </div>
+  </footer>
+</body>
+</html>
