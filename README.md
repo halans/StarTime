@@ -21,7 +21,7 @@ The site is three static pages that share one stylesheet. It has no build step, 
 | `privacy.html` | The privacy policy. |
 | `support.html` | Frequently asked questions and how to get in touch. |
 | `assets/site.css` | Styles shared by every page. |
-| `assets/screens/` | Screens rendered from the app's SwiftUI previews. |
+| `assets/screens/` | Simulator captures from the app repo's `marketing/AppStore/screenshots/`, resized to JPEG. |
 | `assets/icon.png` | App icon, 512 px. |
 | `assets/og-image.png` | Link preview (Open Graph and X card), 1200 × 630 px. |
 | `assets/apple-touch-icon.png` | Home Screen icon for the site, 180 px. |
