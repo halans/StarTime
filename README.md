@@ -28,15 +28,13 @@ The site is three static pages that share one stylesheet. It has no build step, 
 | `assets/favicon.ico` | Browser tab icon, 16, 32 and 48 px. |
 | `assets/favicon-192.png` | Browser tab icon for high-resolution displays, 192 px. |
 | `assets/favicon.png` | The icon in the navigation bar, 64 px. |
-| `assets/app-store-badge.svg` | Apple's "Download on the App Store" badge, for when the app is live. |
+| `assets/app-store-badge.svg` | Apple's "Download on the App Store" badge used on the landing page. |
 | `robots.txt`, `sitemap.xml` | Tell search engines what to index. Update `lastmod` in the sitemap when a page changes. |
 
 The icons and link preview are made by `scripts/make_site_assets.py` in the app repo: `python3 scripts/make_site_assets.py ../StarTime-site`.
 
-## When the app is live
+## App Store
 
-1. Add `<meta name="apple-itunes-app" content="app-id=…">` to every page for the Smart App Banner.
-2. Replace the "Coming soon" badge in `index.html` with the App Store badge linking to the app.
-3. Add `downloadUrl` and `installUrl` to the JSON-LD in `index.html`.
+[Download StarTime](https://apps.apple.com/app/startime-star-trail-shutter/id6841708234). The home page links to the listing, and all three pages include an Apple Smart App Banner.
 
 NPF rule by Frédéric Michaud for the Société Astronomique du Havre (SAH); non-commercial use. iPhone and iPhone Duo are trademarks of Apple Inc.
